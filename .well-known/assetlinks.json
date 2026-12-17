@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.com.guiaexkombeiros.twa",
+      "sha256_cert_fingerprints": [
+        "12:35:CD:18:C8:AE:D8:E4:A4:2A:B2:22:85:CC:DC:15:38:4E:D5:D2:B0:57:8A:57:E3:5F:8C:60:FA:59:6B:80"
+      ]
+    }
+  }
+]
